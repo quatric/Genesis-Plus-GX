@@ -332,7 +332,7 @@ void shutdown(void)
 
   /* shutdown all devices */
   DI_Close();
-  __io_wiisd.shutdown();
+  __io_wiisd.shutdown(&__io_wiisd);
   USBStorage_Deinitialize();
   MOUSE_Deinit();
   USB_Deinitialize();

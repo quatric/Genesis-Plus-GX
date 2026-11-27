@@ -112,7 +112,7 @@ static int MountDVD(void)
 
 #ifdef HW_RVL
   /* on Wii, disc presence can be checked before attempting to mount it */
-  if(!dvd->isInserted())
+  if(!dvd->isInserted(dvd))
   {
     GUI_WaitPrompt("Error","No Disc inserted !");
     return 0;
